@@ -1,0 +1,15 @@
+# Force-ignore all deep native desktop build directories from stats
+android/** linguist-detectable=false
+ios/** linguist-detectable=false
+windows/** linguist-detectable=false
+linux/** linguist-detectable=false
+macos/** linguist-detectable=false
+web/** linguist-detectable=false
+
+# Double-insure by marking them as third-party code packages
+android/** linguist-vendored
+ios/** linguist-vendored
+windows/** linguist-vendored
+linux/** linguist-vendored
+macos/** linguist-vendored
+web/** linguist-vendored
